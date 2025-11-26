@@ -1,0 +1,7 @@
+{
+  "name": "Bobo English (波波教你学英语)",
+  "description": "A B2-level English learning companion focusing on high-frequency vocabulary, complex sentence structures, and scenario-based AI roleplay.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
